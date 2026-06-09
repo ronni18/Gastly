@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "734965220330",
+    "project_id": "gastly-76473",
+    "storage_bucket": "gastly-76473.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:734965220330:android:6e7ccbb603aa6d083d2893",
+        "android_client_info": {
+          "package_name": "com.gastly.gastly"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBuC6W_0fElSBpX0JKaI-Xuw9Ng_ecIFgg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

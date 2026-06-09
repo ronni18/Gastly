@@ -1,0 +1,36 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "gastly-76473",
+          "appId": "1:734965220330:android:6e7ccbb603aa6d083d2893",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "gastly-76473",
+          "configurations": {
+            "android": "1:734965220330:android:6e7ccbb603aa6d083d2893",
+            "ios": "1:734965220330:ios:2c64c85aaf0e99f03d2893",
+            "web": "1:734965220330:web:b58f78f033032a763d2893"
+          }
+        }
+      }
+    }
+  },
+  "firestore": {
+    "rules": "firestore.rules"
+  },
+  "hosting": {
+    "public": "build/web",
+    "ignore": ["firebase.json", "**/.*", "**/node_modules/**"],
+    "rewrites": [
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
+    ]
+  }
+}
